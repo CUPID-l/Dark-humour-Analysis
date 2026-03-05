@@ -1,0 +1,237 @@
+{
+  "vocab_size": 50000,
+  "max_length": 128,
+  "special_tokens": {
+    "<PAD>": 0,
+    "<UNK>": 1,
+    "<BOS>": 2,
+    "<EOS>": 3
+  },
+  "pad_id": 0,
+  "unk_id": 1,
+  "bos_id": 2,
+  "eos_id": 3,
+  "build_stats": {
+    "vocab_size": 50000,
+    "max_vocab_requested": 50000,
+    "min_freq": 1,
+    "total_corpus_tokens": 1691181,
+    "unique_corpus_tokens": 82450,
+    "tokens_after_min_freq": 82450,
+    "tokens_in_vocab": 49996,
+    "special_tokens": 4,
+    "coverage_pct": 98.08,
+    "empty_texts": 0,
+    "top_50_tokens": [
+      {
+        "token": "<url>",
+        "freq": 118937
+      },
+      {
+        "token": ".",
+        "freq": 64256
+      },
+      {
+        "token": "nigga",
+        "freq": 59179
+      },
+      {
+        "token": "<user>",
+        "freq": 56523
+      },
+      {
+        "token": "a",
+        "freq": 38090
+      },
+      {
+        "token": "the",
+        "freq": 31479
+      },
+      {
+        "token": "<emoji>",
+        "freq": 30191
+      },
+      {
+        "token": "i",
+        "freq": 26307
+      },
+      {
+        "token": "this",
+        "freq": 24745
+      },
+      {
+        "token": "you",
+        "freq": 23586
+      },
+      {
+        "token": "to",
+        "freq": 20748
+      },
+      {
+        "token": ",",
+        "freq": 19126
+      },
+      {
+        "token": "my",
+        "freq": 19022
+      },
+      {
+        "token": "!",
+        "freq": 18865
+      },
+      {
+        "token": "'",
+        "freq": 17226
+      },
+      {
+        "token": "and",
+        "freq": 15201
+      },
+      {
+        "token": "me",
+        "freq": 14780
+      },
+      {
+        "token": "?",
+        "freq": 13798
+      },
+      {
+        "token": "is",
+        "freq": 13066
+      },
+      {
+        "token": "that",
+        "freq": 12385
+      },
+      {
+        "token": "in",
+        "freq": 12289
+      },
+      {
+        "token": ":",
+        "freq": 12060
+      },
+      {
+        "token": "cunt",
+        "freq": 11613
+      },
+      {
+        "token": "of",
+        "freq": 9883
+      },
+      {
+        "token": "on",
+        "freq": 9584
+      },
+      {
+        "token": "like",
+        "freq": 9291
+      },
+      {
+        "token": "it",
+        "freq": 8773
+      },
+      {
+        "token": "for",
+        "freq": 8427
+      },
+      {
+        "token": "\"",
+        "freq": 7562
+      },
+      {
+        "token": "with",
+        "freq": 6594
+      },
+      {
+        "token": "when",
+        "freq": 6565
+      },
+      {
+        "token": "he",
+        "freq": 6442
+      },
+      {
+        "token": "be",
+        "freq": 6258
+      },
+      {
+        "token": "twat",
+        "freq": 5955
+      },
+      {
+        "token": "s",
+        "freq": 5707
+      },
+      {
+        "token": "what",
+        "freq": 5532
+      },
+      {
+        "token": "just",
+        "freq": 5511
+      },
+      {
+        "token": "your",
+        "freq": 5352
+      },
+      {
+        "token": "up",
+        "freq": 5207
+      },
+      {
+        "token": "dyke",
+        "freq": 5203
+      },
+      {
+        "token": "was",
+        "freq": 5132
+      },
+      {
+        "token": "at",
+        "freq": 5016
+      },
+      {
+        "token": "but",
+        "freq": 4889
+      },
+      {
+        "token": "ass",
+        "freq": 4841
+      },
+      {
+        "token": "faggot",
+        "freq": 4681
+      },
+      {
+        "token": "t",
+        "freq": 4410
+      },
+      {
+        "token": "retarded",
+        "freq": 4331
+      },
+      {
+        "token": "so",
+        "freq": 4258
+      },
+      {
+        "token": "got",
+        "freq": 4173
+      },
+      {
+        "token": "out",
+        "freq": 4171
+      }
+    ],
+    "freq_distribution": {
+      "freq_1": 54041,
+      "freq_2_5": 17276,
+      "freq_6_20": 6782,
+      "freq_21_100": 3126,
+      "freq_101_1000": 1039,
+      "freq_1000+": 186
+    },
+    "oov_tokens_excluded": 0
+  }
+}

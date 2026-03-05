@@ -1,0 +1,117 @@
+{
+  "total_samples": 144076,
+  "total_dark": 38538,
+  "total_non_dark": 105538,
+  "dark_ratio": 0.2675,
+  "text_coverage": 0.9989,
+  "sources": {
+    "d_humor": {
+      "total": 4379,
+      "dark": 1974,
+      "non_dark": 2405,
+      "dark_ratio": 0.4508,
+      "splits": {
+        "train": 3064,
+        "val": 656,
+        "test": 659
+      }
+    },
+    "harmeme": {
+      "total": 3509,
+      "dark": 1234,
+      "non_dark": 2275,
+      "dark_ratio": 0.3517,
+      "splits": {
+        "train": 3005,
+        "val": 175,
+        "test": 329
+      }
+    },
+    "memotion": {
+      "total": 6965,
+      "dark": 4273,
+      "non_dark": 2692,
+      "dark_ratio": 0.6135,
+      "splits": {
+        "train": 4875,
+        "val": 1044,
+        "test": 1046
+      }
+    },
+    "mmhs150k": {
+      "total": 125354,
+      "dark": 28661,
+      "non_dark": 96693,
+      "dark_ratio": 0.2286,
+      "splits": {
+        "train": 112624,
+        "val": 4216,
+        "test": 8514
+      }
+    },
+    "propaganda_memes": {
+      "total": 950,
+      "dark": 752,
+      "non_dark": 198,
+      "dark_ratio": 0.7916,
+      "splits": {
+        "train": 687,
+        "val": 63,
+        "test": 200
+      }
+    },
+    "tamil_troll": {
+      "total": 2919,
+      "dark": 1644,
+      "non_dark": 1275,
+      "dark_ratio": 0.5632,
+      "splits": {
+        "train": 2280,
+        "val": 127,
+        "test": 512
+      }
+    }
+  },
+  "splits": {
+    "train": {
+      "total": 126535,
+      "dark": 30092,
+      "non_dark": 96443,
+      "dark_ratio": 0.2378
+    },
+    "val": {
+      "total": 6281,
+      "dark": 3073,
+      "non_dark": 3208,
+      "dark_ratio": 0.4893
+    },
+    "test": {
+      "total": 11260,
+      "dark": 5373,
+      "non_dark": 5887,
+      "dark_ratio": 0.4772
+    }
+  },
+  "target_distribution": {
+    "None": 15409,
+    "Racist": 12010,
+    "Sexist": 10131,
+    "Mental_Health": 280,
+    "Violence_Death": 207,
+    "Religion_Political": 407,
+    "Disability": 94
+  },
+  "intensity_distribution": {
+    "level_0": 105538,
+    "level_1": 12341,
+    "level_2": 21810,
+    "level_3": 4387
+  },
+  "assembly_timestamp": "2026-02-23T23:06:17.863640",
+  "seed": 42,
+  "changes": [
+    "Re-split D-Humor from test-only to 70/15/15 train/val/test (stratified by dark_humor)",
+    "Carved 20% of Tamil Troll test into val (stratified by dark_humor)",
+    "Confidence values clamped to [0, 1] (16 values from MMHS150K were > 1.0)"
+  ]
+}

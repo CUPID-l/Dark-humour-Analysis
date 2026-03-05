@@ -1,0 +1,233 @@
+{
+  "split": "test",
+  "n_samples": 11260,
+  "dark_humor": {
+    "Clean": {
+      "precision": 68.68,
+      "recall": 62.95,
+      "f1": 65.69,
+      "support": 5887
+    },
+    "Dark": {
+      "precision": 62.81,
+      "recall": 68.55,
+      "f1": 65.55,
+      "support": 5373
+    },
+    "macro_avg": {
+      "precision": 65.74,
+      "recall": 65.75,
+      "f1": 65.62,
+      "support": 11260
+    },
+    "weighted_avg": {
+      "precision": 65.88,
+      "recall": 65.62,
+      "f1": 65.62,
+      "support": 11260
+    }
+  },
+  "target": {
+    "Normal": {
+      "precision": 57.65,
+      "recall": 87.31,
+      "f1": 69.45,
+      "support": 2261
+    },
+    "Racist": {
+      "precision": 83.78,
+      "recall": 33.46,
+      "f1": 47.82,
+      "support": 1590
+    },
+    "Sexist": {
+      "precision": 84.84,
+      "recall": 64.73,
+      "f1": 73.43,
+      "support": 1375
+    },
+    "Mental Health": {
+      "precision": 53.33,
+      "recall": 53.33,
+      "f1": 53.33,
+      "support": 45
+    },
+    "Violence/Death": {
+      "precision": 15.96,
+      "recall": 50.0,
+      "f1": 24.19,
+      "support": 30
+    },
+    "Political/Religious": {
+      "precision": 23.3,
+      "recall": 41.38,
+      "f1": 29.81,
+      "support": 58
+    },
+    "Disability": {
+      "precision": 43.48,
+      "recall": 71.43,
+      "f1": 54.05,
+      "support": 14
+    },
+    "macro_avg": {
+      "precision": 51.76,
+      "recall": 57.38,
+      "f1": 50.3,
+      "support": 5373
+    },
+    "weighted_avg": {
+      "precision": 71.66,
+      "recall": 64.57,
+      "f1": 63.21,
+      "support": 5373
+    }
+  },
+  "intensity": {
+    "None": {
+      "precision": 0.0,
+      "recall": 0,
+      "f1": 0,
+      "support": 0
+    },
+    "Mild": {
+      "precision": 69.77,
+      "recall": 38.06,
+      "f1": 49.25,
+      "support": 1813
+    },
+    "Moderate": {
+      "precision": 62.07,
+      "recall": 55.52,
+      "f1": 58.61,
+      "support": 3006
+    },
+    "High": {
+      "precision": 60.0,
+      "recall": 0.54,
+      "f1": 1.07,
+      "support": 554
+    },
+    "macro_avg": {
+      "precision": 63.95,
+      "recall": 31.37,
+      "f1": 36.31,
+      "support": 5373
+    },
+    "weighted_avg": {
+      "precision": 64.45,
+      "recall": 43.96,
+      "f1": 49.52,
+      "support": 5373
+    }
+  },
+  "risk": {
+    "mae": 0.2475147694349289,
+    "rmse": 0.36349305510520935,
+    "correlation": -0.03018284402668675
+  },
+  "confusion_matrices": {
+    "dark_humor": [
+      [
+        3706,
+        2181
+      ],
+      [
+        1690,
+        3683
+      ]
+    ],
+    "target": [
+      [
+        1974,
+        85,
+        104,
+        10,
+        33,
+        48,
+        7
+      ],
+      [
+        985,
+        532,
+        49,
+        0,
+        3,
+        21,
+        0
+      ],
+      [
+        417,
+        18,
+        890,
+        7,
+        29,
+        9,
+        5
+      ],
+      [
+        6,
+        0,
+        3,
+        24,
+        12,
+        0,
+        0
+      ],
+      [
+        8,
+        0,
+        1,
+        4,
+        15,
+        1,
+        1
+      ],
+      [
+        31,
+        0,
+        2,
+        0,
+        1,
+        24,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        0,
+        1,
+        0,
+        10
+      ]
+    ],
+    "intensity": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        507,
+        690,
+        615,
+        1
+      ],
+      [
+        1079,
+        257,
+        1669,
+        1
+      ],
+      [
+        104,
+        42,
+        405,
+        3
+      ]
+    ]
+  },
+  "gated_inference": true
+}

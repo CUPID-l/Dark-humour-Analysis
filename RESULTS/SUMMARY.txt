@@ -1,0 +1,59 @@
+======================================================================
+MULTIMODAL DARK HUMOR DETECTION — RESULTS SUMMARY
+======================================================================
+
+--- Training ---
+Epochs trained:     7
+Best epoch:         2
+Best val F1:        67.33%
+
+--- Test Set Performance ---
+Dark Humor Accuracy: 65.62%
+Dark Humor F1:       65.55%
+Dark Humor Precision: 62.81%
+Dark Humor Recall:   68.55%
+Target Accuracy:     80.55%
+Intensity Accuracy:  65.44%
+Risk MAE:            0.0754
+
+--- Detailed Evaluation (n=11260) ---
+
+Dark Humor Classification:
+     Clean: P=68.7%  R=63.0%  F1=65.7%  (n=5887)
+      Dark: P=62.8%  R=68.5%  F1=65.5%  (n=5373)
+
+Target Classification (dark samples only):
+                Normal: P=57.6%  R=87.3%  F1=69.5%  (n=2261)
+                Racist: P=83.8%  R=33.5%  F1=47.8%  (n=1590)
+                Sexist: P=84.8%  R=64.7%  F1=73.4%  (n=1375)
+         Mental Health: P=53.3%  R=53.3%  F1=53.3%  (n=45)
+        Violence/Death: P=16.0%  R=50.0%  F1=24.2%  (n=30)
+   Political/Religious: P=23.3%  R=41.4%  F1=29.8%  (n=58)
+            Disability: P=43.5%  R=71.4%  F1=54.0%  (n=14)
+
+Intensity Classification (dark samples only):
+        Mild: P=69.8%  R=38.1%  F1=49.2%  (n=1813)
+    Moderate: P=62.1%  R=55.5%  F1=58.6%  (n=3006)
+        High: P=60.0%  R=0.5%  F1=1.1%  (n=554)
+
+Risk Score Regression:
+  MAE:         0.2475
+  RMSE:        0.3635
+  Correlation: -0.0302
+
+--- Ablation Study ---
+Variant              Branches                          DH F1  Tgt Acc     Params
+------------------------------------------------------------------------------
+full                 CLIP-img+CLIP-txt+RoBERTa+BiLSTM   66.08%   80.42%     36.5M
+no_bilstm            CLIP-img+CLIP-txt+RoBERTa        66.91%   80.85%      2.7M
+no_clip              RoBERTa+BiLSTM                   65.75%   79.94%     35.5M
+no_roberta           CLIP-img+CLIP-txt+BiLSTM         66.31%   80.48%     35.7M
+bilstm_only          BiLSTM                           64.59%   78.08%     34.7M
+
+Branch contributions (delta from full model F1 = 66.08%):
+  Remove       Bilstm: +0.83% F1
+  Remove         Clip: -0.33% F1
+  Remove      Roberta: +0.23% F1
+  Remove  Bilstm Only: -1.49% F1
+
+======================================================================

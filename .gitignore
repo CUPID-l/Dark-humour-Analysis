@@ -1,0 +1,71 @@
+# ============================================================
+# Multimodal Dark Humor Detection & Mental State Analysis
+# ============================================================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# --- Virtual Environment ---
+venv/
+.venv/
+env/
+
+# --- IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Large Binary Files (not for git) ---
+*.tar
+*.zip
+*.gz
+*.pt
+*.pth
+*.safetensors
+*.onnx
+
+# --- Model Output Directories ---
+model_output/
+RESULTS/best_model.pt
+
+# --- Data Directories (too large for git) ---
+data/all_images/
+data/raw_datasets/
+data/feature_cache/
+data/mapped/
+data/ocr_cache/
+
+# --- Build Artifacts ---
+build_output.txt
+colab_package.zip
+all_images.tar
+
+# --- Credentials (NEVER commit) ---
+credentials.json
+token.json
+kaggle.json
+*.key
+*.pem
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Misc ---
+*.log
+*.bak
+*_backup.*
+copilot_export_diagnostics_*
